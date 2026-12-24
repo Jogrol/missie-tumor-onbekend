@@ -17,7 +17,7 @@ const YouTubeCarousel: React.FC<YouTubeCarouselProps> = ({
         <div className="w-full max-w-3xl aspect-w-16 aspect-h-9">
           <iframe
             key={videos[activeIndex]}
-            src={`https://www.youtube.com/embed/${videos[activeIndex]}`}
+            src={`https://www.youtube-nocookie.com/embed/${videos[activeIndex]}`}
             title={names[activeIndex] || `Video ${activeIndex + 1}`}
             referrerPolicy="strict-origin-when-cross-origin"
             frameBorder="0"
