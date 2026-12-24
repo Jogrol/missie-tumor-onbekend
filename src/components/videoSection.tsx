@@ -12,7 +12,7 @@ const VideoSection = ({
       <div className="w-full px-4 sm-px-0 md:w-2/3">
       <div className="aspect-w-16 aspect-h-9">
         <iframe
-          src="https://www.youtube.com/embed/QpKoIZCCNZE"
+          src="https://www.youtube-nocookie.com/embed/QpKoIZCCNZE"
           title="Animatie: Wat is PTO?"
           referrerPolicy="strict-origin-when-cross-origin"
           frameBorder="0"
